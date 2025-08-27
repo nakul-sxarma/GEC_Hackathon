@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Promptothon | GEC Innovate 2025</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="promptothon">
+<header class="site-header sticky">
+  <div class="container nav-wrapper">
+    <div class="logo-area">
+      <div class="logo-circle" aria-hidden="true">GI</div>
+      <span class="site-title">GEC Innovate 2025</span>
+    </div>
+    <nav class="main-nav" aria-label="Main navigation">
+      <button class="nav-toggle" aria-expanded="false" aria-label="Open menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="hackathon.html">Hackathon</a></li>
+        <li><a href="promptothon.html" class="active">Promptothon</a></li>
+        <li><a href="participate.html">Participation</a></li>
+        <li><a href="contact.html">Queries</a></li>
+        <li><a href="contact.html#contact-section">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a class="social" href="#" aria-label="LinkedIn" title="LinkedIn">in</a>
+      <a class="social" href="#" aria-label="Instagram" title="Instagram">ig</a>
+      <a class="social" href="#" aria-label="Twitter" title="Twitter">𝕏</a>
+      <button class="btn ghost small" disabled title="Coming soon">Login / Register</button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="breadcrumb">
+        <a href="index.html">Home</a> › <span>Promptothon</span>
+      </nav>
+      <h1>Promptothon</h1>
+      <p>Craft powerful AI prompts, evaluate responses and iterate for precision. Creativity + structure. Optimize for clarity, constraints and context injection.</p>
+      <div class="tag">Timeline: 10 - 14 Nov 2025 (Async + Showcase)</div>
+      <a href="participate.html" class="btn primary mt-1-2">Participate Now</a>
+    </div>
+  </section>
+  <section class="container section-pad-a">
+    <h2 class="section-title mt-0">How It Works</h2>
+    <div class="timeline">
+      <div class="timeline-step"><div class="num">1</div><div><h4>Receive Prompt Pack</h4><p>A set of themes & constraints (e.g. tone, safety, localization).</p></div></div>
+      <div class="timeline-step"><div class="num">2</div><div><h4>Design & Iterate</h4><p>Refine structure, persona, chain-of-thought scaffolds.</p></div></div>
+      <div class="timeline-step"><div class="num">3</div><div><h4>Evaluate Outputs</h4><p>Benchmark for consistency, safety, specificity & latency.</p></div></div>
+      <div class="timeline-step"><div class="num">4</div><div><h4>Submit & Showcase</h4><p>Provide prompt, rationale and graded output samples.</p></div></div>
+    </div>
+    <h2 class="section-title mt-3-2">Rules & Judging</h2>
+    <div class="why-cards">
+      <div class="why-card"><div class="ic">✅</div><div><h3>Clarity</h3><p>Explicit roles, constraints & success criteria.</p></div></div>
+      <div class="why-card"><div class="ic">🧪</div><div><h3>Evaluation Rigor</h3><p>Demonstrate test cases & rejection handling.</p></div></div>
+      <div class="why-card"><div class="ic">🧠</div><div><h3>Creativity</h3><p>Novel framing & composability.</p></div></div>
+      <div class="why-card"><div class="ic">🔒</div><div><h3>Safety</h3><p>Avoids leakage, abuse & bias escalation.</p></div></div>
+    </div>
+
+    <h2 class="section-title mt-3-2">Sample Prompts</h2>
+    <div class="carousel" id="prompt-carousel">
+      <div class="carousel-track">
+        <div class="slide"><div class="feature-card prompt-card"><h3>Localization Prompt</h3><p>Translate product descriptions into Spanish with:
+        <br>- Preserve brand tone
+        <br>- Provide 2 variants
+        <br>- Validate gender neutrality
+        <br>- Output JSON array.</p></div></div>
+        <div class="slide"><div class="feature-card prompt-card"><h3>Data Summarizer</h3><p>Given raw customer support logs produce:
+        <br>1. Issue taxonomy (top 5)
+        <br>2. Sentiment distribution
+        <br>3. 3 prioritized remediation suggestions.</p></div></div>
+        <div class="slide"><div class="feature-card prompt-card"><h3>Policy Compliance</h3><p>Assess user input for ToS violation; respond with structured JSON {risk_level, reasons[], safe_version}.</p></div></div>
+        <div class="slide"><div class="feature-card prompt-card"><h3>Chain-of-Thought Tutor</h3><p>Guide a student through solving a physics problem by asking incremental questions and verifying prior step correctness before proceeding.</p></div></div>
+      </div>
+      <button class="carousel-btn prev" aria-label="Previous">‹</button>
+      <button class="carousel-btn next" aria-label="Next">›</button>
+      <div class="carousel-dots" role="tablist"></div>
+    </div>
+    <div style="text-align:center;" class="mt-2-8">
+      <a href="participate.html" class="btn primary lg">Participate Now</a>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h4>GEC Innovate 2025</h4>
+      <p class="small">Building future-ready talent through practical innovation.</p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="hackathon.html">Hackathon</a></li>
+        <li><a href="promptothon.html">Promptothon</a></li>
+        <li><a href="participate.html">Participate</a></li>
+        <li><a href="contact.html">Queries</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul class="footer-links">
+        <li>Email: <a href="mailto:team@gecinnovate.dev">team@gecinnovate.dev</a></li>
+        <li>Phone: <a href="tel:+911234567890">+91 12345 67890</a></li>
+      </ul>
+      <div class="social-row">
+        <a href="#" aria-label="LinkedIn" class="social sm">in</a>
+        <a href="#" aria-label="Instagram" class="social sm">ig</a>
+        <a href="#" aria-label="Twitter" class="social sm">𝕏</a>
+      </div>
+    </div>
+    <div>
+      <h4>Stay Updated</h4>
+      <form class="mini-form" onsubmit="event.preventDefault(); alert('Subscribed!');">
+        <input type="email" placeholder="Email" aria-label="Email" required />
+        <button class="btn primary small" type="submit">Join</button>
+      </form>
+    </div>
+  </div>
+  <div class="legal">© <span id="year"></span> GEC Innovate. All rights reserved.</div>
+</footer>
+<button class="fab" id="fab-query" aria-label="Have a Question?">?</button>
+<div class="modal" id="query-modal" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="modal-dialog">
+    <button class="close-btn" data-close>&times;</button>
+    <h3>Have a Question?</h3>
+    <form id="query-form">
+      <label>Name<input name="name" required></label>
+      <label>Email<input name="email" type="email" required></label>
+      <label>Type
+        <select name="type" required>
+          <option value="Hackathon">Hackathon</option>
+          <option value="Promptothon" selected>Promptothon</option>
+          <option value="Payment">Payment</option>
+          <option value="Other">Other</option>
+        </select>
+      </label>
+      <label>Message<textarea name="message" rows="4" required></textarea></label>
+      <button class="btn primary full" type="submit">Send</button>
+    </form>
+    <p class="small muted" id="query-status" role="status" aria-live="polite"></p>
+  </div>
+</div>
+<script defer src="assets/js/main.js"></script>
+</body>
+</html>

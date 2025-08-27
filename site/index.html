@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>GEC Innovate 2025 - Home</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="GEC Innovate 2025 Hackathon & Promptothon" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body data-page="home">
+<header class="site-header sticky">
+  <div class="container nav-wrapper">
+    <div class="logo-area">
+      <div class="logo-circle" aria-hidden="true">GI</div>
+      <span class="site-title">GEC Innovate 2025</span>
+    </div>
+    <nav class="main-nav" aria-label="Main navigation">
+      <button class="nav-toggle" aria-expanded="false" aria-label="Open menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="hackathon.html">Hackathon</a></li>
+        <li><a href="promptothon.html">Promptothon</a></li>
+        <li><a href="participate.html">Participation</a></li>
+        <li><a href="contact.html">Queries</a></li>
+        <li><a href="contact.html#contact-section">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a class="social" href="#" aria-label="LinkedIn" title="LinkedIn">in</a>
+      <a class="social" href="#" aria-label="Instagram" title="Instagram">ig</a>
+      <a class="social" href="#" aria-label="Twitter" title="Twitter">𝕏</a>
+      <button class="btn ghost small" disabled title="Coming soon">Login / Register</button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="hero gradient-bg">
+    <canvas id="hero-anim" aria-hidden="true"></canvas>
+    <div class="hero-content container">
+      <h1 class="hero-title">Welcome to <span class="accent">GEC Innovate 2025</span></h1>
+      <p class="hero-sub">Code. Create. Compete. A dual experience: Hackathon + Promptothon.</p>
+      <div class="hero-ctas">
+        <a href="hackathon.html" class="btn primary lg">Explore Hackathon</a>
+        <a href="promptothon.html" class="btn outline lg">Discover Promptothon</a>
+      </div>
+      <div class="stats-bar" id="live-stats" aria-live="polite">
+        <div class="stat"><span id="participant-count">0</span><label>Participants</label></div>
+        <div class="stat"><span id="submission-count">0</span><label>Registrations</label></div>
+        <div class="stat"><span id="trending-domain">-</span><label>Trending Domain</label></div>
+      </div>
+    </div>
+    <div class="wave-sep" aria-hidden="true"></div>
+  </section>
+  <section class="about container" id="about">
+    <h2 class="section-title">About The Event</h2>
+    <p class="center mw">
+      GEC Innovate 2025 brings together innovators, designers and prompt engineers for an immersive 36-hour creativity sprint.
+      Build prototypes, craft powerful AI prompts, and learn from experienced mentors.
+    </p>
+    <div class="carousel" aria-label="Event gallery">
+      <div class="carousel-track">
+        <div class="slide"><img src="https://source.unsplash.com/featured/?coding" alt="Coding collaboration"></div>
+        <div class="slide"><img src="https://source.unsplash.com/featured/?hackathon" alt="Hackathon energy"></div>
+        <div class="slide"><img src="https://source.unsplash.com/featured/?teamwork" alt="Team working"></div>
+        <div class="slide"><img src="https://source.unsplash.com/featured/?innovation" alt="Innovation concept"></div>
+      </div>
+      <button class="carousel-btn prev" aria-label="Previous">‹</button>
+      <button class="carousel-btn next" aria-label="Next">›</button>
+      <div class="carousel-dots" role="tablist"></div>
+    </div>
+  </section>
+  <section class="highlights" id="highlights">
+    <div class="container">
+      <h2 class="section-title">Why Join?</h2>
+      <div class="cards-grid">
+        <div class="feature-card">
+          <div class="icon-circle">👥</div>
+          <h3>Who Can Join?</h3>
+          <p>Open to all students & early professionals passionate about technology or AI creativity.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon-circle">🎓</div>
+          <h3>What You'll Learn</h3>
+          <p>Rapid prototyping, prompt engineering, collaboration and presentation skills.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon-circle">🏆</div>
+          <h3>Exciting Prizes</h3>
+          <p>Track awards, best prompt design, innovation badge & certificates for all participants.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon-circle">🧑‍🏫</div>
+          <h3>Mentor Support</h3>
+          <p>Industry mentors, structured roadmap resources and dedicated Q&A support channel.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h4>GEC Innovate 2025</h4>
+      <p class="small">Building future-ready talent through practical innovation.</p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="hackathon.html">Hackathon</a></li>
+        <li><a href="promptothon.html">Promptothon</a></li>
+        <li><a href="participate.html">Participate</a></li>
+        <li><a href="contact.html">Queries</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul class="footer-links">
+        <li>Email: <a href="mailto:team@gecinnovate.dev">team@gecinnovate.dev</a></li>
+        <li>Phone: <a href="tel:+911234567890">+91 12345 67890</a></li>
+      </ul>
+      <div class="social-row">
+        <a href="#" aria-label="LinkedIn" class="social sm">in</a>
+        <a href="#" aria-label="Instagram" class="social sm">ig</a>
+        <a href="#" aria-label="Twitter" class="social sm">𝕏</a>
+      </div>
+    </div>
+    <div>
+      <h4>Stay Updated</h4>
+      <form class="mini-form" onsubmit="event.preventDefault(); alert('Subscribed!');">
+        <input type="email" placeholder="Email" aria-label="Email" required />
+        <button class="btn primary small" type="submit">Join</button>
+      </form>
+    </div>
+  </div>
+  <div class="legal">© <span id="year"></span> GEC Innovate. All rights reserved.</div>
+</footer>
+<button class="fab" id="fab-query" aria-label="Have a Question?">?</button>
+<div class="modal" id="query-modal" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="modal-dialog">
+    <button class="close-btn" data-close>&times;</button>
+    <h3>Have a Question?</h3>
+    <form id="query-form">
+      <label>Name<input name="name" required></label>
+      <label>Email<input name="email" type="email" required></label>
+      <label>Type
+        <select name="type" required>
+          <option value="Hackathon">Hackathon</option>
+          <option value="Promptothon">Promptothon</option>
+          <option value="Payment">Payment</option>
+          <option value="Other">Other</option>
+        </select>
+      </label>
+      <label>Message<textarea name="message" rows="4" required></textarea></label>
+      <button class="btn primary full" type="submit">Send</button>
+    </form>
+    <p class="small muted" id="query-status" role="status" aria-live="polite"></p>
+  </div>
+</div>
+</body>
+</html>
+

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Participate | GEC Innovate 2025</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="participate">
+<header class="site-header sticky">
+  <div class="container nav-wrapper">
+    <div class="logo-area">
+      <div class="logo-circle" aria-hidden="true">GI</div>
+      <span class="site-title">GEC Innovate 2025</span>
+    </div>
+    <nav class="main-nav" aria-label="Main navigation">
+      <button class="nav-toggle" aria-expanded="false" aria-label="Open menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="hackathon.html">Hackathon</a></li>
+        <li><a href="promptothon.html">Promptothon</a></li>
+        <li><a href="participate.html" class="active">Participation</a></li>
+        <li><a href="contact.html">Queries</a></li>
+        <li><a href="contact.html#contact-section">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a class="social" href="#" aria-label="LinkedIn" title="LinkedIn">in</a>
+      <a class="social" href="#" aria-label="Instagram" title="Instagram">ig</a>
+      <a class="social" href="#" aria-label="Twitter" title="Twitter">𝕏</a>
+      <button class="btn ghost small" disabled title="Coming soon">Login / Register</button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="breadcrumb">
+        <a href="index.html">Home</a> › <span>Participate</span>
+      </nav>
+      <h1>Registration Wizard</h1>
+      <p>Complete a few quick steps to secure your spot. You'll get an instant confirmation + downloadable ticket.</p>
+    </div>
+  </section>
+  <section class="container section-pad-c">
+    <div id="wizard" aria-live="polite">
+      <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+      <div class="step active" data-step="1" id="step-1">
+        <h2>Step 1: Choose Participation Type</h2>
+        <p>Select the event(s) you want to join.</p>
+        <div class="radios" role="radiogroup" aria-label="Participation Type">
+          <label class="radio-box"><input type="radio" name="ptype" value="hackathon" required /> <span><strong>Hackathon</strong><br><span class="desc-sm">36h build sprint • Prototype deployment</span></span></label>
+          <label class="radio-box"><input type="radio" name="ptype" value="promptothon" /> <span><strong>Promptothon</strong><br><span class="desc-sm">Prompt design • Evaluation rigor • Creativity</span></span></label>
+          <label class="radio-box"><input type="radio" name="ptype" value="both" /> <span><strong>Both</strong><br><span class="desc-sm">Max learning • Bundle discount</span></span></label>
+        </div>
+        <div class="actions">
+          <button class="btn primary" id="to-step-2" disabled>Proceed to Payment</button>
+        </div>
+      </div>
+      <div class="step" data-step="2" id="step-2">
+        <h2>Step 2: Payment</h2>
+        <p>Review fees & complete payment via UPI / Paytm / Card. Then enter your UTR / Ref number.</p>
+        <div class="fee-box" id="fee-box">
+          <div class="fee-row"><span>Selected</span><strong id="fee-selected">-</strong></div>
+          <div class="fee-row"><span>Fee</span><strong id="fee-amount">₹0</strong></div>
+          <div class="notice">Pay to UPI ID: <strong id="upi-id">gecinnovate@upi</strong> <button class="copy-btn" type="button" id="copy-upi">Copy</button><br>Reference will appear in 1–3 minutes; you can proceed once you have a UTR.</div>
+          <label class="inline small-line">UTR / Ref Number <input type="text" id="utr-input" placeholder="UTR12345" required /></label>
+        </div>
+        <div class="actions">
+          <button class="btn ghost" data-prev>Back</button>
+          <button class="btn primary" id="to-step-3" disabled>Continue</button>
+        </div>
+      </div>
+      <div class="step" data-step="3" id="step-3">
+        <h2>Step 3: Participant Details</h2>
+        <p>Provide your information. Ensure email & phone are accurate.</p>
+        <form id="reg-form" novalidate>
+          <div class="grid-2">
+            <label>Name<input name="name" required /></label>
+            <label>College ID<input name="collegeId" required /></label>
+            <label>Email<input type="email" name="email" required /></label>
+            <label>Contact Number<input name="phone" type="tel" pattern="[0-9 +-]{7,15}" required /></label>
+            <label>Domain
+              <select name="domain" required>
+                <option value="AI/ML">AI / ML</option>
+                <option value="Web">Web Dev</option>
+                <option value="Blockchain">Blockchain</option>
+                <option value="IoT">IoT</option>
+                <option value="Cybersecurity">Cybersecurity</option>
+                <option value="Sustainability">Sustainability</option>
+              </select>
+            </label>
+            <label>UTR Number<input name="utr" id="utr-final" required /></label>
+          </div>
+          <div class="upload-wrap">
+            <label class="upload-label">Optional Project / Demo</label>
+            <label class="upload"> <input type="file" name="project" class="hidden-file" id="project-file" /> <span id="upload-text">Click to upload (zip/pdf) or drop here</span></label>
+          </div>
+          <div class="actions">
+            <button class="btn ghost" data-prev type="button">Back</button>
+            <button class="btn primary" type="submit">Submit Registration</button>
+          </div>
+        </form>
+      </div>
+      <div class="step" data-step="4" id="step-4" aria-live="polite">
+        <h2>Registration Successful!</h2>
+        <p>Your registration has been recorded. A summary is below. Keep your ticket for entry.</p>
+        <div class="ticket" id="ticket">
+          <h3>GEC Innovate 2025</h3>
+          <div id="ticket-body" class="ticket-body">Loading...</div>
+          <div class="fee-row mt-1-2">
+            <span class="badge" id="ticket-type">-</span>
+            <button class="btn outline small" id="download-ticket" type="button">Download Ticket PDF</button>
+          </div>
+        </div>
+        <div class="actions">
+          <a class="btn primary" href="index.html">Back Home</a>
+          <a class="btn ghost" href="participate.html">New Registration</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h4>GEC Innovate 2025</h4>
+      <p class="small">Building future-ready talent through practical innovation.</p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="hackathon.html">Hackathon</a></li>
+        <li><a href="promptothon.html">Promptothon</a></li>
+        <li><a href="participate.html">Participate</a></li>
+        <li><a href="contact.html">Queries</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul class="footer-links">
+        <li>Email: <a href="mailto:team@gecinnovate.dev">team@gecinnovate.dev</a></li>
+        <li>Phone: <a href="tel:+911234567890">+91 12345 67890</a></li>
+      </ul>
+      <div class="social-row">
+        <a href="#" aria-label="LinkedIn" class="social sm">in</a>
+        <a href="#" aria-label="Instagram" class="social sm">ig</a>
+        <a href="#" aria-label="Twitter" class="social sm">𝕏</a>
+      </div>
+    </div>
+    <div>
+      <h4>Stay Updated</h4>
+      <form class="mini-form" data-subscribe>
+        <input type="email" placeholder="Email" aria-label="Email" required />
+        <button class="btn primary small" type="submit">Join</button>
+      </form>
+    </div>
+  </div>
+  <div class="legal">© <span id="year"></span> GEC Innovate. All rights reserved.</div>
+</footer>
+<button class="fab" id="fab-query" aria-label="Have a Question?">?</button>
+<div class="modal" id="query-modal" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="modal-dialog">
+    <button class="close-btn" data-close>&times;</button>
+    <h3>Have a Question?</h3>
+    <form id="query-form">
+      <label>Name<input name="name" required></label>
+      <label>Email<input name="email" type="email" required></label>
+      <label>Type
+        <select name="type" required>
+          <option value="Hackathon">Hackathon</option>
+          <option value="Promptothon">Promptothon</option>
+          <option value="Payment">Payment</option>
+          <option value="Other">Other</option>
+        </select>
+      </label>
+      <label>Message<textarea name="message" rows="4" required></textarea></label>
+      <button class="btn primary full" type="submit">Send</button>
+    </form>
+    <p class="small muted" id="query-status" role="status" aria-live="polite"></p>
+  </div>
+</div>
+<script defer src="assets/js/main.js"></script>
+</body>
+</html>
